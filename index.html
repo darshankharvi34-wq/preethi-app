@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PREETHI Mechanics and Car Services - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico"> <!-- Now showing -->
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="login-container">
+            <div class="header-section">
+                <h1>PREETHI Mechanics and Car Services</h1>
+                <p class="tagline">Your Trusted Partner in Repairs & Wiring</p>
+            </div>
+            <form id="loginForm" class="login-form">
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <input type="password" id="password" placeholder="Enter your password" required>
+                <button type="submit">Login with Email</button>
+            </form>
+            <div class="divider"><span>or</span></div>
+            <button id="googleLogin" class="social-btn">
+                <img src="google-icon.png" alt="Google" class="google-icon">
+                Continue with Google
+            </button>
+            <button id="guestLogin" class="guest-btn">👤 Continue as Guest</button>
+            <div class="footer-section">
+                <hr class="slogan-line">
+                <p class="slogan">Happy Customers, Hassle-Free Repairs!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay" style="display: none;">
+        <div class="loader"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Login Form Submission with Loading Effect
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const loadingOverlay = document.getElementById('loadingOverlay');
+            loadingOverlay.style.display = 'flex'; // Show loader
+
+            // Simulate loading (2 seconds), then redirect
+            setTimeout(() => {
+                loadingOverlay.style.display = 'none'; // Hide loader
+                window.location.href = 'services.html'; // Redirect to services page
+            }, 2000);
+        });
+
+        // Guest Login with Loading Effect
+        document.getElementById('guestLogin').addEventListener('click', function(e) {
+            e.preventDefault();
+            const loadingOverlay = document.getElementById('loadingOverlay');
+            loadingOverlay.style.display = 'flex'; // Show loader
+
+            // Simulate loading (2 seconds), then redirect
+            setTimeout(() => {
+                loadingOverlay.style.display = 'none'; // Hide loader
+                window.location.href = 'services.html'; // Redirect to services page
+            }, 2000);
+        });
+
+        // Google Login with Loading Effect (Placeholder)
+        document.getElementById('googleLogin').addEventListener('click', function(e) {
+            e.preventDefault();
+            const loadingOverlay = document.getElementById('loadingOverlay');
+            loadingOverlay.style.display = 'flex'; // Show loader
+
+            // Simulate loading (2 seconds), then redirect
+            setTimeout(() => {
+                loadingOverlay.style.display = 'none'; // Hide loader
+                window.location.href = 'services.html'; // Redirect to services page
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
